@@ -6,7 +6,7 @@ number = 16
 print("Square root of 16:", math.sqrt(number))
 
 angle_deg = 60
-angle_rad = math.radians(angle_deg) # cos() and sin() take radians
+angle_rad = math.radians(angle_deg) 
 
 print("cos(60 degrees) =", math.cos(angle_rad))
 print("sin(60 degrees) =", math.sin(angle_rad))
