@@ -1,7 +1,7 @@
-a = 10 # int
-b = 3.14 # float
-c = 'A' # char (Python has no separate char type, a single character is a str)
-d = "Hello, Python" # string
+a = 10 
+b = 3.14 
+c = 'A'
+d = "Hello, Python" 
 
 print("Value of a:", a, "| Type:", type(a))
 print("Value of b:", b, "| Type:", type(b))
